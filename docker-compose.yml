@@ -1,0 +1,16 @@
+services:
+  chandra_bot:
+    build: .
+    container_name: chandra_bot
+    volumes:
+      - .:/app
+      - chandra_node_modules:/app/node_modules
+      - ./session:/app/session
+    ports:
+      - "3000:3000"  # Opsional jika nanti pakai REST API
+    command: nodemon index.js
+    environment:
+      - TZ=Asia/Jakarta
+
+volumes:
+  chandra_node_modules:

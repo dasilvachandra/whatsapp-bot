@@ -1,0 +1,25 @@
+# Dependency folder
+node_modules/
+
+# Session atau cache
+session/
+
+# Environment variables (jika nanti kamu buat)
+.env
+
+# Log file
+*.log
+
+# Output sementara/script
+*.tmp
+*.bak
+
+# File shell script yang mungkin hanya untuk lokal
+list_files.sh
+logout.sh
+
+# Semua file teks yang tidak relevan dengan kode
+*.txt
+
+# VSCode config
+.vscode/
